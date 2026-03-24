@@ -1,0 +1,24 @@
+{
+  "name": "openclaw-free-ai-mcp",
+  "version": "1.0.0",
+  "description": "免费AI调用MCP服务器 - 支持豆包、DeepSeek、Kimi等",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mcp",
+    "ai",
+    "free",
+    "doubao",
+    "deepseek",
+    "kimi"
+  ],
+  "author": "llw",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  }
+}
